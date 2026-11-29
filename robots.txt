@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adnaanfaiz93-sys.github.io/multiplication-table-chart/sitemap.xml
